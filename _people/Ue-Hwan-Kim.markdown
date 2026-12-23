@@ -42,11 +42,11 @@ Associate Professor <br/>
 <br/>
 ## Academic Service
 - Editorial Roles
-  - Associate Editor, IEEE ICRA 2027
-  - Associate Editor, IEEE RA-L 2026
+  - Associate Editor, IEEE ICRA 2026, 2027
+  - Associate Editor, IEEE RA-L 2026, 2027
   - Associate Editor, ICCAS 2026
   - Associate Editor, UR 2023, 2024, 2025
-  - Editorial Board, ICROS 2022, 2023, 2024, 2025, 2026
+  - Editorial Board, ICROS 2022, 2023, 2024, 2025, 2026, 2027
 - Conference Organization
   - IEEE ICRA 2027 (Satellite Centers)
   - IEEE IV 2024 (Financial Chair)
